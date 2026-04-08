@@ -2,7 +2,10 @@
 #[derive(Debug)]
 pub enum TokenType {
     Identifier,
-    Number,
+    AngkaLiteral,
+    PetikLiteral,
+    Benar,
+    Salah,
 
     Plus,
     Minus,
@@ -12,12 +15,34 @@ pub enum TokenType {
 
     Equal,
     EqualEqual,
+    BangEqual,
     Less,
     LessEqual,
     Greater,
     GreaterEqual,
 
-    Kalau, Namun, Datum
+    Pipe,
+    Ampersand,
+    Bang,
+
+    PipeLine,
+    Dot,
+    Comma,
+    Colon,
+    Lparen,
+    Rparen,
+    Lsquare,
+    Rsquare,
+    Lcurly,
+    Rcurly,
+
+    Arrow,
+    Dollar,
+
+    Kalau, Namun, Datum, Slagi, Untuk,
+    Cetak, Henti, Lewat, Dalam, Hasil,
+    Kerja, Jenis, Model, Tetap, Modul,
+    Lihat, Kasus, Jatuh, Rubah,
 }
 
 pub struct Token {

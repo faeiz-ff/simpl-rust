@@ -6,12 +6,12 @@ use std::io::{self, Write};
 use crate::lexer::Lexer;
 
 fn main() -> io::Result<()> {
+    let mut lexr = Lexer::new();
     
     loop {
         print!(">> ");
         io::stdout().flush()?;
 
-        let mut lexr = Lexer::new();
         let mut buff = String::new();
     
         io::stdin().read_line(&mut buff)?;
